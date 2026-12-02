@@ -6,7 +6,7 @@
 
 ### Behind the work
 
-I'm Analice, a Full Stack Developer at **Bosch Service Solutions**. My work spans interfaces, backend systems, and cloud delivery. In my own products, I take that further: from the first design decision to deployment and maintenance.
+I'm Analice, a Full Stack Developer at **IBR Tech**. My work spans interfaces, backend systems, and cloud delivery. In my own products, I take that further: from the first design decision to deployment and maintenance.
 
 I started in tech as an apprentice and grew into an analyst. Alongside my work, I'm pursuing an MBA in **Software Architecture** at Full Cycle.
 
